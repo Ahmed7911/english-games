@@ -1,5 +1,3 @@
-import type { ComponentType } from "react";
-import MainCard from "./components/MainCard";
 import FlippingCardGame from "./components/FlippingCard";
 
 
