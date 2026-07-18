@@ -230,20 +230,7 @@ export default function FlippingCardGame() {
       {/* Main card — centred image */}
       <MainCard imageUrl={question.imageUrl} />
 
-      {/* Feedback message */}
-      {answered && (
-        <div className={`text-sm font-semibold px-5 py-2.5 rounded-xl border
-          ${cardStates[question.correctId] === "correct"
-            ? "bg-emerald-500/10 border-emerald-500/30 text-emerald-400"
-            : "bg-red-500/10 border-red-500/30 text-red-400"}`}>
-          {Object.values(cardStates).some((s, _, arr) => s === "correct") &&
-          cardStates[question.cards.find((c) => c.id === question.correctId)!.id] === "correct"
-            ? "إجابة صحيحة! 🎉"
-            : `الإجابة الصحيحة: ${question.cards.find((c) => c.id === question.correctId)?.face2}`
-          }
-        </div>
-      )}
-
+      
       {/* Three flipping cards in a row */}
       <div className="flex flex-row items-center justify-center gap-5 flex-wrap">
         {question.cards.map((card) => (
